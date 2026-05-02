@@ -1,0 +1,24 @@
+.hh1 {
+    width: 15px 20px;
+    text-align: center;
+}
+
+.pp1 {
+    text-align: left;
+    color: red;
+}
+
+.Gya1 {
+    display: flex;
+    justify-content: center;
+}
+
+.pp2 {
+    color: green;
+    text-align: center;
+}
+
+body {
+    background: linear-gradient(pink, white);
+    background-repeat: no-repeat;
+}
